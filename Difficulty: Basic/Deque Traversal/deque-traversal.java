@@ -1,10 +1,9 @@
 class Solution {
     public static void printDeque(ArrayDeque<Integer> deq) {
         // code here
-        for (int num : deq) {
-            System.out.print(num + " ");
+        while (!deq.isEmpty()) {
+            System.out.print(deq.poll() + " ");
         }
-        
         System.out.println();
     }
 }
